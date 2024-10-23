@@ -42,6 +42,6 @@ o	pegarImgLogo(): void - Método para pegar o logotipo. <br>
   **ListView**: Para a exibição de longas descrições ou várias curiosidades sobre a vida e trabalho de Adam.<br>
 **Navigator**: Para Trocar de Tela <br>
 **Container**: Para encapsular cada impacto ou artista semelhante de forma visualmente organizada, podendo incluir uma imagem relacionada.<br>
-**TextButton **:para permitir a navegação entre diferentes partes da aplicação (como trocar tela para mais detalhes sobre o legado).<br>
+**TextButton**:para permitir a navegação entre diferentes partes da aplicação (como trocar tela para mais detalhes sobre o legado).<br>
  **Image**: Para carregar e exibir as imagens das obras de arte associadas ao artista (usando o atributo imagem).<br>
 
