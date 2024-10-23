@@ -5,9 +5,9 @@ Atributos:<br>
 o	titulo: string - O título da história. <br>
 o	historia: string - A descrição da história. <br>
 o	curiosidades: string - Curiosidades sobre Adam Adamowicz. <br>
-•	Métodos: 
-o	trocarDeTela(): void - Método para trocar de tela.
-o	obterDetalhes(): void - Método para obter detalhes da história.
+•	Métodos: <br>
+o	trocarDeTela(): void - Método para trocar de tela.<br>
+o	obterDetalhes(): void - Método para obter detalhes da história.<br>
 
 <h2>Classe: Empresa</h2>
 	Atributos:<br>
@@ -33,3 +33,15 @@ Métodos:
 o	trocarDeTela(): void - Método para trocar de tela. <br>
 o	pegarImgDasArtes(): void - Método para pegar as imagens das artes. <br>
 o	pegarImgLogo(): void - Método para pegar o logotipo. <br>
+
+
+## Widget que serão usados:
+  **Scaffold**: Estrutura básica da tela, fornecendo o esqueleto para a navegação e barra de ferramentas.<br>
+ **AppBar**: Barra de título com o nome da tela ou uma breve descrição sobre Adam Adamowicz.<br>
+  **Text**: Usado para exibir o título, descrição e curiosidades.<br>
+  **ListView**: Para a exibição de longas descrições ou várias curiosidades sobre a vida e trabalho de Adam.<br>
+**Navigator**: Para Trocar de Tela <br>
+**Container**: Para encapsular cada impacto ou artista semelhante de forma visualmente organizada, podendo incluir uma imagem relacionada.<br>
+**TextButton **:para permitir a navegação entre diferentes partes da aplicação (como trocar tela para mais detalhes sobre o legado).<br>
+ **Image**: Para carregar e exibir as imagens das obras de arte associadas ao artista (usando o atributo imagem).<br>
+
