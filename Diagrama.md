@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/adf7f2c7-b867-4f37-8fa9-1827bca0d5a7)
+![image](https://github.com/user-attachments/assets/6acf3239-d6fb-4edb-b71d-920363a0e83f)
 
 <h2>Classe: História de Adam Adamowicz</h2>
 •	Atributos:<br>
